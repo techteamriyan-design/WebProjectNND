@@ -12,25 +12,25 @@ const services = [
     icon: Smartphone,
     title: 'Mobile Recharge',
     description: 'Top up your mobile and DTH services in seconds.',
-    href: '/services'
+    href: '/services/mobile-recharge'
   },
   {
     icon: CreditCard,
     title: 'Bill Payments',
     description: 'Effortlessly handle all your utility and bill payments.',
-    href: '/services'
+    href: '/services/bill-payments'
   },
   {
     icon: TrendingUp,
     title: 'Investments',
     description: 'Discover intelligent ways to grow your wealth.',
-    href: '/services'
+    href: '/services/investments'
   },
   {
     icon: Shield,
     title: 'Insurance',
     description: 'Protect what matters most with our accessible insurance plans.',
-    href: '/services'
+    href: '/services/insurance'
   },
 ]
 

@@ -79,6 +79,17 @@ export function Navbar() {
 
           {/* Right Actions */}
           <div className="flex items-center gap-3">
+            <motion.a
+              href="https://www.esmartpay.in/login"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hidden sm:inline-flex px-6 py-2.5 text-primary border border-primary rounded-lg font-semibold text-sm hover:bg-primary/10 transition-all"
+              whileHover={{ scale: 1.05, y: -2 }}
+              whileTap={{ scale: 0.95 }}
+            >
+              Login
+            </motion.a>
+
             <Link href="/contact">
               <motion.button
                 className="hidden sm:inline-flex px-6 py-2.5 bg-primary text-primary-foreground rounded-lg font-semibold text-sm hover:shadow-lg hover:shadow-primary/25 transition-all"
@@ -129,6 +140,17 @@ export function Navbar() {
                 </Link>
               </motion.div>
             ))}
+            <motion.a
+              href="https://www.esmartpay.in/login"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="block w-full mt-2 px-4 py-3 text-primary border border-primary rounded-lg font-semibold text-sm text-center hover:bg-primary/10 transition-all"
+              whileHover={{ scale: 1.02 }}
+              whileTap={{ scale: 0.98 }}
+              onClick={() => setIsOpen(false)}
+            >
+              Login
+            </motion.a>
             <Link href="/contact">
               <motion.button
                 className="w-full mt-2 px-4 py-3 bg-primary text-primary-foreground rounded-lg font-semibold text-sm"
